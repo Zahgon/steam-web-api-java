@@ -14,109 +14,87 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiServi
  *      "https://developer.valvesoftware.com/wiki/Steam_Web_API#GetRecentlyPlayedGames_.28v0001.29"
  *      >https://developer.valvesoftware.com/wiki/Steam_Web_API#GetRecentlyPlayedGames_.28v0001.29</a>
  * @author lpradel
- *
  */
 public class GetRecentlyPlayedGamesRequest extends SteamWebApiRequest {
 
-	private GetRecentlyPlayedGamesRequest(SteamWebApiRequestBuilder builder) {
-		super(builder);
-	}
+    private GetRecentlyPlayedGamesRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
-	/**
-	 * The service parameter instance of {@link SteamWebApiServiceParameter} for
-	 * {@link GetRecentlyPlayedGamesRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	@JsonInclude(JsonInclude.Include.NON_NULL)
-	public static class GetRecentlyPlayedGamesRequestServiceParameter extends
-			SteamWebApiServiceParameter {
+    /**
+     * The service parameter instance of {@link SteamWebApiServiceParameter} for
+     * {@link GetRecentlyPlayedGamesRequest}.
+     *
+     * @author lpradel
+     */
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    public static class GetRecentlyPlayedGamesRequestServiceParameter extends SteamWebApiServiceParameter {
 
-		private String steamId;
+        private String steamId;
 
-		private Integer count;
+        private Integer count;
 
-		@JsonProperty(GetRecentlyPlayedGamesRequestBuilder.REQUEST_PARAM_STEAM_ID)
-		public String getSteamId() {
-			return steamId;
-		}
+        @JsonProperty(GetRecentlyPlayedGamesRequestBuilder.REQUEST_PARAM_STEAM_ID)
+        public String getSteamId() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@JsonProperty(GetRecentlyPlayedGamesRequestBuilder.REQUEST_PARAM_COUNT)
-		public Integer getCount() {
-			return count;
-		}
+        @JsonProperty(GetRecentlyPlayedGamesRequestBuilder.REQUEST_PARAM_COUNT)
+        public Integer getCount() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		public void setSteamId(String steamId) {
-			this.steamId = steamId;
-		}
+        public void setSteamId(String steamId) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		public void setCount(Integer count) {
-			this.count = count;
-		}
-	}
+        public void setCount(Integer count) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 
-	/**
-	 * Builder object to create instances of {@link SteamWebApiRequest} for
-	 * request type {@link GetRecentlyPlayedGamesRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	public static class GetRecentlyPlayedGamesRequestBuilder extends
-			AbstractSteamWebApiServiceRequestBuilder {
+    /**
+     * Builder object to create instances of {@link SteamWebApiRequest} for
+     * request type {@link GetRecentlyPlayedGamesRequest}.
+     *
+     * @author lpradel
+     */
+    public static class GetRecentlyPlayedGamesRequestBuilder extends AbstractSteamWebApiServiceRequestBuilder {
 
-		private final String steamId;
+        private final String steamId;
 
-		private Integer count;
+        private Integer count;
 
-		public static final String REQUEST_PARAM_STEAM_ID = "steamid";
+        public static final String REQUEST_PARAM_STEAM_ID = "steamid";
 
-		public static final String REQUEST_PARAM_COUNT = "count";
+        public static final String REQUEST_PARAM_COUNT = "count";
 
-		public GetRecentlyPlayedGamesRequestBuilder(String steamId) {
+        public GetRecentlyPlayedGamesRequestBuilder(String steamId) {
+            this.steamId = steamId;
+        }
 
-			this.steamId = steamId;
-		}
+        public GetRecentlyPlayedGamesRequestBuilder count(Integer count) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		public GetRecentlyPlayedGamesRequestBuilder count(Integer count) {
+        @Override
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			this.count = count;
-			return this;
-		}
+        @Override
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterface getInterface() {
+        @Override
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			return SteamWebApiInterface.I_PLAYER_SERVICE;
-		}
-
-		@Override
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return SteamWebApiInterfaceMethod.GET_RECENTLY_PLAYED_GAMES;
-		}
-
-		@Override
-		protected SteamWebApiVersion getVersion() {
-
-			return SteamWebApiVersion.VERSION_ONE;
-		}
-
-		@Override
-		public GetRecentlyPlayedGamesRequest buildRequest() {
-
-			GetRecentlyPlayedGamesRequestServiceParameter serviceParameter = new GetRecentlyPlayedGamesRequestServiceParameter();
-
-			serviceParameter.setSteamId(steamId);
-
-			if (count != null) {
-				serviceParameter.setCount(count);
-			}
-
-			addServiceParameter(serviceParameter);
-
-			return new GetRecentlyPlayedGamesRequest(this);
-		}
-	}
+        @Override
+        public GetRecentlyPlayedGamesRequest buildRequest() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

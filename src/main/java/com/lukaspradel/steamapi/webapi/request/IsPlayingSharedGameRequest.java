@@ -14,102 +14,84 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiServi
  *      "https://developer.valvesoftware.com/wiki/Steam_Web_API#IsPlayingSharedGame_.28v0001.29"
  *      >https://developer.valvesoftware.com/wiki/Steam_Web_API#IsPlayingSharedGame_.28v0001.29</a>
  * @author lpradel
- *
  */
 public class IsPlayingSharedGameRequest extends SteamWebApiRequest {
 
-	private IsPlayingSharedGameRequest(SteamWebApiRequestBuilder builder) {
-		super(builder);
-	}
+    private IsPlayingSharedGameRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
-	/**
-	 * The service parameter instance of {@link SteamWebApiServiceParameter} for
-	 * {@link IsPlayingSharedGameRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	@JsonInclude(JsonInclude.Include.NON_NULL)
-	public static class IsPlayingSharedGameRequestServiceParameter extends
-			SteamWebApiServiceParameter {
+    /**
+     * The service parameter instance of {@link SteamWebApiServiceParameter} for
+     * {@link IsPlayingSharedGameRequest}.
+     *
+     * @author lpradel
+     */
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    public static class IsPlayingSharedGameRequestServiceParameter extends SteamWebApiServiceParameter {
 
-		private String steamId;
+        private String steamId;
 
-		private Integer appIdPlaying;
+        private Integer appIdPlaying;
 
-		@JsonProperty(IsPlayingSharedGameRequestBuilder.REQUEST_PARAM_STEAM_ID)
-		public String getSteamId() {
-			return steamId;
-		}
+        @JsonProperty(IsPlayingSharedGameRequestBuilder.REQUEST_PARAM_STEAM_ID)
+        public String getSteamId() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@JsonProperty(IsPlayingSharedGameRequestBuilder.REQUEST_PARAM_APP_ID_PLAYING)
-		public Integer getAppIdPlaying() {
-			return appIdPlaying;
-		}
+        @JsonProperty(IsPlayingSharedGameRequestBuilder.REQUEST_PARAM_APP_ID_PLAYING)
+        public Integer getAppIdPlaying() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		public void setSteamId(String steamId) {
-			this.steamId = steamId;
-		}
+        public void setSteamId(String steamId) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		public void setAppIdPlaying(Integer appIdPlaying) {
-			this.appIdPlaying = appIdPlaying;
-		}
-	}
+        public void setAppIdPlaying(Integer appIdPlaying) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 
-	/**
-	 * Builder object to create instances of {@link SteamWebApiRequest} for
-	 * request type {@link IsPlayingSharedGameRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	public static class IsPlayingSharedGameRequestBuilder extends
-			AbstractSteamWebApiServiceRequestBuilder {
+    /**
+     * Builder object to create instances of {@link SteamWebApiRequest} for
+     * request type {@link IsPlayingSharedGameRequest}.
+     *
+     * @author lpradel
+     */
+    public static class IsPlayingSharedGameRequestBuilder extends AbstractSteamWebApiServiceRequestBuilder {
 
-		private final String steamId;
+        private final String steamId;
 
-		private final Integer appIdPlaying;
+        private final Integer appIdPlaying;
 
-		public static final String REQUEST_PARAM_STEAM_ID = "steamid";
+        public static final String REQUEST_PARAM_STEAM_ID = "steamid";
 
-		public static final String REQUEST_PARAM_APP_ID_PLAYING = "appid_playing";
+        public static final String REQUEST_PARAM_APP_ID_PLAYING = "appid_playing";
 
-		public IsPlayingSharedGameRequestBuilder(String steamId,
-				Integer appIdPlaying) {
+        public IsPlayingSharedGameRequestBuilder(String steamId, Integer appIdPlaying) {
+            this.steamId = steamId;
+            this.appIdPlaying = appIdPlaying;
+        }
 
-			this.steamId = steamId;
-			this.appIdPlaying = appIdPlaying;
-		}
+        @Override
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterface getInterface() {
+        @Override
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			return SteamWebApiInterface.I_PLAYER_SERVICE;
-		}
+        @Override
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return SteamWebApiInterfaceMethod.IS_PLAYING_SHARED_GAME;
-		}
-
-		@Override
-		protected SteamWebApiVersion getVersion() {
-
-			return SteamWebApiVersion.VERSION_ONE;
-		}
-
-		@Override
-		public IsPlayingSharedGameRequest buildRequest() {
-
-			IsPlayingSharedGameRequestServiceParameter serviceParameter = new IsPlayingSharedGameRequestServiceParameter();
-
-			serviceParameter.setSteamId(steamId);
-			serviceParameter.setAppIdPlaying(appIdPlaying);
-
-			addServiceParameter(serviceParameter);
-
-			return new IsPlayingSharedGameRequest(this);
-		}
-	}
+        @Override
+        public IsPlayingSharedGameRequest buildRequest() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

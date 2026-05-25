@@ -10,79 +10,65 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  */
 public class ResolveVanityUrlRequest extends SteamWebApiRequest {
 
-	/**
-	 * Steam Web API Request ResolveVanityURL
-	 *
-	 * @param builder The request builder
-	 * @see <a href=
-	 *      "https://partner.steamgames.com/doc/webapi/ISteamUser#ResolveVanityURL"
-	 *      >https://partner.steamgames.com/doc/webapi/ISteamUser#ResolveVanityURL</a>
-	 */
-	protected ResolveVanityUrlRequest(SteamWebApiRequestBuilder builder) {
-		super(builder);
-	}
+    /**
+     * Steam Web API Request ResolveVanityURL
+     *
+     * @param builder The request builder
+     * @see <a href=
+     *      "https://partner.steamgames.com/doc/webapi/ISteamUser#ResolveVanityURL"
+     *      >https://partner.steamgames.com/doc/webapi/ISteamUser#ResolveVanityURL</a>
+     */
+    protected ResolveVanityUrlRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
-	public static class ResolveVanityUrlRequestBuilder extends
-			AbstractSteamWebApiRequestBuilder {
+    public static class ResolveVanityUrlRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
-		public static final String REQUEST_PARAM_VANITY_URL = "vanityurl";
+        public static final String REQUEST_PARAM_VANITY_URL = "vanityurl";
 
-		public static final String REQUEST_PARAM_URL_TYPE = "url_type";
+        public static final String REQUEST_PARAM_URL_TYPE = "url_type";
 
-		private final String vanityUrl;
-		private Integer urlType;
+        private final String vanityUrl;
 
-		/**
-		 * @param vanityUrl The vanity URL to get a SteamID for (Can simply be the Steam user name) (NOT NULL)
-		 */
-		public ResolveVanityUrlRequestBuilder(String vanityUrl) {
+        private Integer urlType;
 
-			// Validate parameter, otherwise the wrong SteamID gets returned
-			if (vanityUrl == null) {
-				throw new IllegalArgumentException("vanityUrl must be NOT null");
-			}
+        /**
+         * @param vanityUrl The vanity URL to get a SteamID for (Can simply be the Steam user name) (NOT NULL)
+         */
+        public ResolveVanityUrlRequestBuilder(String vanityUrl) {
+            // Validate parameter, otherwise the wrong SteamID gets returned
+            if (vanityUrl == null) {
+                throw new IllegalArgumentException("vanityUrl must be NOT null");
+            }
+            this.vanityUrl = vanityUrl;
+        }
 
-			this.vanityUrl = vanityUrl;
-		}
+        /**
+         * @param urlType The type of vanity URL<br>1 (default): Individual profile<br>2: Group<br>3: Official game group
+         * @return The request builder
+         */
+        public ResolveVanityUrlRequestBuilder urlType(Integer urlType) {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		/**
-		 * @param urlType The type of vanity URL<br>1 (default): Individual profile<br>2: Group<br>3: Official game group
-		 * @return The request builder
-		 */
-		public ResolveVanityUrlRequestBuilder urlType(Integer urlType) {
+        @Override
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			this.urlType = urlType;
-			return this;
-		}
+        @Override
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterface getInterface() {
+        @Override
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			return SteamWebApiInterface.I_STEAM_USER;
-		}
-
-		@Override
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return SteamWebApiInterfaceMethod.RESOLVE_VANITY_URL;
-		}
-
-		@Override
-		protected SteamWebApiVersion getVersion() {
-
-			return SteamWebApiVersion.VERSION_ONE;
-		}
-
-		@Override
-		public ResolveVanityUrlRequest buildRequest() {
-
-			addParameter(REQUEST_PARAM_VANITY_URL, vanityUrl);
-
-			if (urlType != null) {
-				addParameter(REQUEST_PARAM_URL_TYPE, urlType);
-			}
-
-			return new ResolveVanityUrlRequest(this);
-		}
-	}
+        @Override
+        public ResolveVanityUrlRequest buildRequest() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

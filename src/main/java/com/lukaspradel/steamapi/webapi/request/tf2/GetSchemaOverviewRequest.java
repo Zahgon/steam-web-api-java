@@ -13,7 +13,6 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetSchemaOverview"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetSchemaOverview</a>
  * @author Mihajlo Nesic
- *
  */
 public class GetSchemaOverviewRequest extends SteamWebApiRequest {
 
@@ -22,36 +21,33 @@ public class GetSchemaOverviewRequest extends SteamWebApiRequest {
     }
 
     public static class GetSchemaOverviewRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         private String language;
 
         public static final String REQUEST_PARAM_LANGUAGE = "language";
 
         public GetSchemaOverviewRequestBuilder language(String language) {
-            this.language = language;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_ECON_TF2;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_SCHEMA_OVERVIEW;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetSchemaOverviewRequest buildRequest() {
-            if (language != null) {
-                addParameter(REQUEST_PARAM_LANGUAGE, language);
-            }
-            return new GetSchemaOverviewRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

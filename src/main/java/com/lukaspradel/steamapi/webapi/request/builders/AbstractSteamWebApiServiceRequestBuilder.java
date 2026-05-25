@@ -16,35 +16,23 @@ import com.lukaspradel.steamapi.webapi.request.SteamWebApiServiceParameter;
  *      "https://developer.valvesoftware.com/wiki/Steam_Web_API#Calling_Service_interfaces"
  *      >https://developer.valvesoftware.com/wiki/Steam_Web_API#Calling_Service_interfaces</a>
  * @author lpradel
- *
  */
-public abstract class AbstractSteamWebApiServiceRequestBuilder extends
-		AbstractSteamWebApiRequestBuilder {
+public abstract class AbstractSteamWebApiServiceRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
-	/**
-	 * The request parameter name of the service-specific parameter.
-	 */
-	static final String REQUEST_PARAM_INPUT_JSON = "input_json";
+    /**
+     * The request parameter name of the service-specific parameter.
+     */
+    static final String REQUEST_PARAM_INPUT_JSON = "input_json";
 
-	private final ObjectMapper mapper = new ObjectMapper();
+    private final ObjectMapper mapper = new ObjectMapper();
 
-	/**
-	 * Converts the service parameter POJO to a JSON string and adds the JSON
-	 * string as a normal GET parameter.
-	 *
-	 * @param serviceParameter parameter which should be mapped
-	 */
-	protected void addServiceParameter(
-			SteamWebApiServiceParameter serviceParameter) {
-
-		try {
-			String serviceParameterJson = mapper
-					.writeValueAsString(serviceParameter);
-
-			addParameter(REQUEST_PARAM_INPUT_JSON, serviceParameterJson);
-		} catch (JsonProcessingException e) {
-			throw new IllegalArgumentException(
-					"The given request parameters cannot be mapped to JSON.", e);
-		}
-	}
+    /**
+     * Converts the service parameter POJO to a JSON string and adds the JSON
+     * string as a normal GET parameter.
+     *
+     * @param serviceParameter parameter which should be mapped
+     */
+    protected void addServiceParameter(SteamWebApiServiceParameter serviceParameter) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

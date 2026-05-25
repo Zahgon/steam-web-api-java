@@ -2,7 +2,6 @@ package com.lukaspradel.steamapi.webapi.request;
 
 import com.lukaspradel.steamapi.core.SteamApiRequestHandler;
 import com.lukaspradel.steamapi.core.exception.SteamApiException;
-
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
@@ -12,100 +11,40 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse.BodyHandlers;
 import java.util.Map;
 import java.util.stream.Stream;
-
 import static java.nio.charset.StandardCharsets.UTF_8;
 import static java.util.stream.Collectors.joining;
 
 public class SteamWebApiRequestHandler extends SteamApiRequestHandler {
 
+    public SteamWebApiRequestHandler(boolean useHttps, String baseUrl, String key) {
+        super(useHttps, baseUrl, key);
+    }
 
+    public String getWebApiResponse(SteamWebApiRequest request) throws SteamApiException {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public SteamWebApiRequestHandler(boolean useHttps, String baseUrl, String key) {
-		super(useHttps, baseUrl, key);
-	}
+    URI getRequestUrl(SteamWebApiRequest request) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public String getWebApiResponse(SteamWebApiRequest request) throws SteamApiException {
-		return getWebApiResponse(getRequestUrl(request));
-	}
+    String getRequestPath(SteamWebApiRequest request) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	URI getRequestUrl(SteamWebApiRequest request) {
-		String scheme = getProtocol();
-		String host = getBaseUrl();
-		String path = getRequestPath(request);
-		String query = getRequestQuery(request.getParameters());
+    String getRequestQuery(Map<String, String> parameters) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return getRequestUri(scheme, host, path, query);
-	}
+    URI getRequestUri(String scheme, String host, String path, String query) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	String getRequestPath(SteamWebApiRequest request) {
-		// creates "/ApiInterface/InterfaceMethod/Version"
-		return Stream.of(
-				request.getApiInterface(),
-				request.getInterfaceMethod(),
-				request.getVersion()
-		)
-		.map(Object::toString)
-		.collect(joining("/", "/", ""));
-	}
+    String getWebApiResponse(URI requestUrl) throws SteamApiException {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	String getRequestQuery(Map<String, String> parameters) {
-		if (getKey() == null) {
-			throw new IllegalArgumentException("Steam API key is not present or null");
-		}
-
-		for (var e : parameters.entrySet()) {
-			if (e.getKey() == null) {
-				throw new IllegalArgumentException("The key of the parameter with the value '" + e.getValue() + "' is null");
-			}
-		}
-
-		parameters.put("key", getKey());
-		return parameters.entrySet().stream()
-				.map(e -> {
-					String v = e.getValue(); // if the value of the parameter is null, we replace it with an empty String
-					return e.getKey() + '=' + URLEncoder.encode(v == null ? "" : v, UTF_8);
-				})
-				.collect(joining("&"));
-	}
-
-	URI getRequestUri(String scheme, String host, String path, String query) {
-		var uri = new StringBuilder();
-
-		uri.append(scheme);
-		uri.append("://");
-		uri.append(host);
-		uri.append(path);
-		uri.append("?");
-		uri.append(query);
-
-		try {
-			return new URI(uri.toString());
-		} catch (URISyntaxException e) {
-			throw new IllegalArgumentException(
-					"Failed to construct a valid request URI due to the following error: " + e.getMessage(), e);
-		}
-	}
-
-	String getWebApiResponse(URI requestUrl) throws SteamApiException {
-		HttpClient client = getHttpClient();
-		HttpRequest getRequest = HttpRequest.newBuilder(requestUrl).build();
-
-		try {
-			var response = client.send(getRequest, BodyHandlers.ofString());
-			int statusCode = response.statusCode();
-
-			if (HttpStatus.Is2xxStatus(statusCode)) {
-				return response.body();
-			} else{
-				throw new SteamApiException(statusCode);
-			}
-		} catch (IOException | InterruptedException exception) {
-			throw new SteamApiException(exception);
-		}
-	}
-
-	HttpClient getHttpClient() {
-		return HttpClient.newHttpClient();
-	}
+    HttpClient getHttpClient() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
-

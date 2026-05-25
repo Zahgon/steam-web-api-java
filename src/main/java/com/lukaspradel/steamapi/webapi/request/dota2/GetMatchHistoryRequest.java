@@ -5,7 +5,6 @@ import com.lukaspradel.steamapi.webapi.core.SteamWebApiInterfaceMethod;
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiVersion;
 import com.lukaspradel.steamapi.webapi.request.SteamWebApiRequest;
 import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiRequestBuilder;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -16,24 +15,36 @@ import java.util.List;
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetMatchHistory"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetMatchHistory</a>
  * @author Pazus
- *
  */
-public class GetMatchHistoryRequest extends SteamWebApiRequest{
-    public GetMatchHistoryRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetMatchHistoryRequest extends SteamWebApiRequest {
+
+    public GetMatchHistoryRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Game mode filter for request type {@link GetMatchHistoryRequest}.
      *
      * @author Pazus
-     *
      */
     public enum GameMode {
 
-
-        NONE(0),ALL_PICK(1),CAPITAINS_MODE(2),RANDOM_DRAFT(3),SINGLE_DRAFT(4),
-        ALL_RANDOM(5),INTRO(6),DIRETIDE(7),REVERSE_CAPRAINS_MODE(8),
-        THE_GREEVILING(9),TUTORIAL(10),MID_ONLY(11),LEAST_PLAYED(12),
-        NEW_PLAYER_POOL(13),COMPEDIUM_MATCHMAKING(14),CAPTAINS_DRAFT(16);
+        NONE(0),
+        ALL_PICK(1),
+        CAPITAINS_MODE(2),
+        RANDOM_DRAFT(3),
+        SINGLE_DRAFT(4),
+        ALL_RANDOM(5),
+        INTRO(6),
+        DIRETIDE(7),
+        REVERSE_CAPRAINS_MODE(8),
+        THE_GREEVILING(9),
+        TUTORIAL(10),
+        MID_ONLY(11),
+        LEAST_PLAYED(12),
+        NEW_PLAYER_POOL(13),
+        COMPEDIUM_MATCHMAKING(14),
+        CAPTAINS_DRAFT(16);
 
         private final int gameMode;
 
@@ -41,31 +52,30 @@ public class GetMatchHistoryRequest extends SteamWebApiRequest{
             this.gameMode = gameMode;
         }
 
-
         @Override
         public String toString() {
-            return String.valueOf(gameMode);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
-
 
     /**
      * Game skill filter for request type {@link GetMatchHistoryRequest}.
      *
      * @author Pazus
-     *
      */
     public enum Skill {
+
         ANY(0), NORMAL(1), HIGH(2), VERY_HIGH(3);
 
         private final int skill;
+
         private Skill(int skill) {
             this.skill = skill;
         }
 
         @Override
         public String toString() {
-            return String.valueOf(skill);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 
@@ -74,131 +84,99 @@ public class GetMatchHistoryRequest extends SteamWebApiRequest{
      * request type {@link GetMatchDetailsRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetMatchHistoryRequestBuilder extends AbstractSteamWebApiRequestBuilder {
-        private List<String> heroIds =  new ArrayList<>();
+
+        private List<String> heroIds = new ArrayList<>();
+
         private GameMode gameMode = null;
+
         private Skill skill = null;
+
         private Integer minPlayers;
+
         private String accountId;
+
         private String leagueId;
+
         private String startAtMatchId;
+
         private Integer matchesRequested;
+
         private String tournamentGamesOnly;
 
         public GetMatchHistoryRequestBuilder heroIdsFilter(List<String> heroIds) {
-            this.heroIds.addAll(heroIds);
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder gameMode(GameMode gameMode) {
-            this.gameMode = gameMode;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder skill(Skill skill) {
-            this.skill = skill;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder minPlayers(Integer minPlayers) {
-            this.minPlayers = minPlayers;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder accountId(String accountId) {
-            this.accountId = accountId;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder leagueId(String leagueId) {
-            this.leagueId = leagueId;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder startAtMatchId(String startAtMatchId) {
-            this.startAtMatchId = startAtMatchId;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder matchesRequested(Integer matchesRequested) {
-            this.matchesRequested = matchesRequested;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetMatchHistoryRequestBuilder tournamentGamesOnly(boolean tournamentGamesOnly) {
-            if (tournamentGamesOnly) {
-                this.tournamentGamesOnly = "1";
-            } else
-                this.tournamentGamesOnly = "0";
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public static final String REQUEST_PARAM_HERO_ID = "hero_id";
+
         public static final String REQUEST_PARAM_GAME_MODE = "game_mode";
+
         public static final String REQUEST_PARAM_SKILL = "skill";
+
         public static final String REQUEST_PARAM_MIN_PLAYERS = "min_players";
+
         public static final String REQUEST_PARAM_ACCOUNT_ID = "account_id";
+
         public static final String REQUEST_PARAM_LEAGUE_ID = "league_id";
+
         public static final String REQUEST_PARAM_START_AT_MATCH_ID = "start_at_match_id";
+
         public static final String REQUEST_PARAM_MATCHES_REQUESTED = "matches_requested";
+
         public static final String REQUEST_PARAM_TOURNAMENT_GAMES_ONLY = "tournament_games_only";
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_MATCH;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_MATCH_HISTORY;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetMatchHistoryRequest buildRequest() {
-            if (!heroIds.isEmpty()) {
-                addListParameter(REQUEST_PARAM_HERO_ID,heroIds);
-            }
-
-            if (gameMode != null) {
-                addParameter(REQUEST_PARAM_GAME_MODE,gameMode.toString());
-            }
-
-            if(skill != null) {
-                addParameter(REQUEST_PARAM_SKILL,skill.toString());
-            }
-
-            if (minPlayers != null) {
-                addParameter(REQUEST_PARAM_MIN_PLAYERS,minPlayers);
-            }
-
-            if (accountId != null) {
-                addParameter(REQUEST_PARAM_ACCOUNT_ID,accountId);
-            }
-
-            if (leagueId != null) {
-                addParameter(REQUEST_PARAM_LEAGUE_ID,leagueId);
-            }
-
-            if (startAtMatchId != null) {
-                addParameter(REQUEST_PARAM_START_AT_MATCH_ID,startAtMatchId);
-            }
-
-            if (matchesRequested != null) {
-                addParameter(REQUEST_PARAM_MATCHES_REQUESTED,matchesRequested);
-            }
-
-            if (tournamentGamesOnly != null) {
-                addParameter(REQUEST_PARAM_TOURNAMENT_GAMES_ONLY,tournamentGamesOnly);
-            }
-
-            return new GetMatchHistoryRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

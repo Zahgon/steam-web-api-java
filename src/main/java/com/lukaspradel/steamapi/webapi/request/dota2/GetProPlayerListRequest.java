@@ -13,37 +13,39 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetProPlayerListRequest"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetProPlayerListRequest</a>
  * @author Pazus
- *
  */
-public class GetProPlayerListRequest extends SteamWebApiRequest{
-    public GetProPlayerListRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetProPlayerListRequest extends SteamWebApiRequest {
+
+    public GetProPlayerListRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetProPlayerListRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetProPlayerListRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_FANTASY;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_PRO_PLAYER_LIST;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetProPlayerListRequest buildRequest() {
-            return new GetProPlayerListRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

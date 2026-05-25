@@ -12,60 +12,47 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://developer.valvesoftware.com/wiki/Steam_Web_API#GetGlobalAchievementPercentagesForApp_.28v0002.29"
  *      >https://developer.valvesoftware.com/wiki/Steam_Web_API#GetGlobalAchievementPercentagesForApp_.28v0002.29</a>
  * @author lpradel
- *
  */
-public class GetGlobalAchievementPercentagesForAppRequest extends
-		SteamWebApiRequest {
+public class GetGlobalAchievementPercentagesForAppRequest extends SteamWebApiRequest {
 
-	private GetGlobalAchievementPercentagesForAppRequest(
-			SteamWebApiRequestBuilder builder) {
-		super(builder);
-	}
+    private GetGlobalAchievementPercentagesForAppRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
-	/**
-	 * Builder object to create instances of {@link SteamWebApiRequest} for
-	 * request type {@link GetGlobalAchievementPercentagesForAppRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	public static class GetGlobalAchievementPercentagesForAppRequestBuilder
-			extends AbstractSteamWebApiRequestBuilder {
+    /**
+     * Builder object to create instances of {@link SteamWebApiRequest} for
+     * request type {@link GetGlobalAchievementPercentagesForAppRequest}.
+     *
+     * @author lpradel
+     */
+    public static class GetGlobalAchievementPercentagesForAppRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
-		private final Integer gameId;
+        private final Integer gameId;
 
-		public static final String REQUEST_PARAM_GAME_ID = "gameid";
+        public static final String REQUEST_PARAM_GAME_ID = "gameid";
 
-		public GetGlobalAchievementPercentagesForAppRequestBuilder(
-				Integer gameId) {
+        public GetGlobalAchievementPercentagesForAppRequestBuilder(Integer gameId) {
+            this.gameId = gameId;
+        }
 
-			this.gameId = gameId;
-		}
+        @Override
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterface getInterface() {
+        @Override
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			return SteamWebApiInterface.I_STEAM_USER_STATS;
-		}
+        @Override
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return SteamWebApiInterfaceMethod.GET_GLOBAL_ACHIEVEMENT_PERCENTAGES_FOR_APP;
-		}
-
-		@Override
-		protected SteamWebApiVersion getVersion() {
-
-			return SteamWebApiVersion.VERSION_TWO;
-		}
-
-		@Override
-		public GetGlobalAchievementPercentagesForAppRequest buildRequest() {
-
-			addParameter(REQUEST_PARAM_GAME_ID, gameId);
-
-			return new GetGlobalAchievementPercentagesForAppRequest(this);
-		}
-	}
+        @Override
+        public GetGlobalAchievementPercentagesForAppRequest buildRequest() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

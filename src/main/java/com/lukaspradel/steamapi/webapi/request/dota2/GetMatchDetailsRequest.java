@@ -13,20 +13,23 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetMatchDetails"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetMatchDetails</a>
  * @author Pazus
- *
  */
-public class GetMatchDetailsRequest extends SteamWebApiRequest{
-    public GetMatchDetailsRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetMatchDetailsRequest extends SteamWebApiRequest {
+
+    public GetMatchDetailsRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetMatchDetailsRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetMatchDetailsRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         private final String matchId;
+
         public static final String REQUEST_PARAM_MATCH_ID = "match_id";
 
         public GetMatchDetailsRequestBuilder(String matchId) {
@@ -35,26 +38,22 @@ public class GetMatchDetailsRequest extends SteamWebApiRequest{
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_MATCH;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_MATCH_DETAILS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetMatchDetailsRequest buildRequest() {
-            addParameter(REQUEST_PARAM_MATCH_ID,matchId);
-
-            return new GetMatchDetailsRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
-
-
 }

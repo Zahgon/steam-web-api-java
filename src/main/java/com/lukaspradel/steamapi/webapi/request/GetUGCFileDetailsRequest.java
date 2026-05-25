@@ -12,7 +12,6 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetUGCFileDetails"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetUGCFileDetails</a>
  * @author Mihajlo Nesic
- *
  */
 public class GetUGCFileDetailsRequest extends SteamWebApiRequest {
 
@@ -23,11 +22,15 @@ public class GetUGCFileDetailsRequest extends SteamWebApiRequest {
     public static class GetUGCFileDetailsRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
         private final Long ugcId;
+
         private final Integer appId;
+
         private String steamId;
 
         public static final String REQUEST_PARAM_UGC_ID = "ugcid";
+
         public static final String REQUEST_PARAM_APP_ID = "appid";
+
         public static final String REQUEST_PARAM_STEAM_ID = "steamid";
 
         public GetUGCFileDetailsRequestBuilder(Long ugcId, Integer appId) {
@@ -36,36 +39,27 @@ public class GetUGCFileDetailsRequest extends SteamWebApiRequest {
         }
 
         public GetUGCFileDetailsRequestBuilder steamId(String steamId) {
-            this.steamId = steamId;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_STEAM_REMOTE_STORAGE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_UGC_FILE_DETAILS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetUGCFileDetailsRequest buildRequest() {
-
-            addParameter(REQUEST_PARAM_UGC_ID, ugcId);
-            addParameter(REQUEST_PARAM_APP_ID, appId);
-
-            if (steamId != null) {
-                addParameter(REQUEST_PARAM_STEAM_ID, steamId);
-            }
-
-            return new GetUGCFileDetailsRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

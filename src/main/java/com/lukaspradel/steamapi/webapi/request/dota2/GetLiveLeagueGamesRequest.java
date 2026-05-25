@@ -13,37 +13,39 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetLeagueListing"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetLeagueListing</a>
  * @author Pazus
- *
  */
-public class GetLiveLeagueGamesRequest extends SteamWebApiRequest{
-    public GetLiveLeagueGamesRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetLiveLeagueGamesRequest extends SteamWebApiRequest {
+
+    public GetLiveLeagueGamesRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetLiveLeagueGamesRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetLiveLeagueGamesRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_MATCH;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_LIVE_LEAGUE_GAMES;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetLiveLeagueGamesRequest buildRequest() {
-            return new GetLiveLeagueGamesRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

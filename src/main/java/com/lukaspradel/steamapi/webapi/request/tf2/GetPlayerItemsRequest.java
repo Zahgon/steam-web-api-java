@@ -13,7 +13,6 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetPlayerItems"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetPlayerItems</a>
  * @author Mihajlo Nesic
- *
  */
 public class GetPlayerItemsRequest extends SteamWebApiRequest {
 
@@ -22,6 +21,7 @@ public class GetPlayerItemsRequest extends SteamWebApiRequest {
     }
 
     public static class GetPlayerItemsRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         private String steamId;
 
         public static final String REQUEST_PARAM_STEAM_ID = "steamid";
@@ -35,23 +35,22 @@ public class GetPlayerItemsRequest extends SteamWebApiRequest {
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_ECON_TF2;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_PLAYER_ITEMS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetPlayerItemsRequest buildRequest() {
-            addParameter(REQUEST_PARAM_STEAM_ID, steamId);
-            return new GetPlayerItemsRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

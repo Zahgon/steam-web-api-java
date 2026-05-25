@@ -13,7 +13,6 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetSchemaItems"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetSchemaItems</a>
  * @author Mihajlo Nesic
- *
  */
 public class GetSchemaItemsRequest extends SteamWebApiRequest {
 
@@ -22,46 +21,41 @@ public class GetSchemaItemsRequest extends SteamWebApiRequest {
     }
 
     public static class GetSchemaItemsRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         private String language;
+
         private Integer start;
 
         public static final String REQUEST_PARAM_LANGUAGE = "language";
+
         public static final String REQUEST_PARAM_START = "start";
 
         public GetSchemaItemsRequestBuilder language(String language) {
-            this.language = language;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetSchemaItemsRequestBuilder start(Integer start) {
-            this.start = start;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_ECON_TF2;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_SCHEMA_ITEMS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetSchemaItemsRequest buildRequest() {
-            if (language != null) {
-                addParameter(REQUEST_PARAM_LANGUAGE, language);
-            }
-            if (start != null) {
-                addParameter(REQUEST_PARAM_START, start);
-            }
-            return new GetSchemaItemsRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

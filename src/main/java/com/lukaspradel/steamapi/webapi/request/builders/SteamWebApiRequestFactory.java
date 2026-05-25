@@ -42,7 +42,6 @@ import com.lukaspradel.steamapi.webapi.request.tf2.GetPlayerItemsRequest.GetPlay
 import com.lukaspradel.steamapi.webapi.request.tf2.GetSchemaItemsRequest;
 import com.lukaspradel.steamapi.webapi.request.tf2.GetSchemaItemsRequest.GetSchemaItemsRequestBuilder;
 import com.lukaspradel.steamapi.webapi.request.tf2.GetSchemaOverviewRequest;
-
 import java.util.Date;
 import java.util.List;
 
@@ -51,239 +50,163 @@ import java.util.List;
  * Alternatively use the *RequestBuilder builders.
  *
  * @author lpradel
- *
  */
 public abstract class SteamWebApiRequestFactory {
 
-	public static GetNewsForAppRequest createGetNewsForAppRequest(int appId) {
+    public static GetNewsForAppRequest createGetNewsForAppRequest(int appId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetNewsForAppRequestBuilder(appId).buildRequest();
-	}
+    public static GetNewsForAppRequest createGetNewsForAppRequest(int appId, int count, int maxLength) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetNewsForAppRequest createGetNewsForAppRequest(int appId,
-			int count, int maxLength) {
+    public static GetGlobalAchievementPercentagesForAppRequest createGetGlobalAchievementPercentagesForAppRequest(int gameId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetNewsForAppRequestBuilder(appId).count(count)
-				.maxLength(maxLength).buildRequest();
-	}
+    public static GetGlobalStatsForGameRequest createGetGlobalStatsForGameRequest(int gameId, int count, List<String> names) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetGlobalAchievementPercentagesForAppRequest createGetGlobalAchievementPercentagesForAppRequest(
-			int gameId) {
+    public static GetPlayerSummariesRequest createGetPlayerSummariesRequest(List<String> steamIds) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetGlobalAchievementPercentagesForAppRequestBuilder(gameId)
-				.buildRequest();
-	}
+    public static GetFriendListRequest createGetFriendListRequest(String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetGlobalStatsForGameRequest createGetGlobalStatsForGameRequest(
-			int gameId, int count, List<String> names) {
+    public static GetFriendListRequest createGetFriendListRequest(String steamId, Relationship relationship) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetGlobalStatsForGameRequestBuilder(gameId, count, names)
-				.buildRequest();
-	}
+    public static GetPlayerAchievementsRequest createGetPlayerAchievementsRequest(int appId, String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetPlayerSummariesRequest createGetPlayerSummariesRequest(
-			List<String> steamIds) {
+    public static GetPlayerAchievementsRequest createGetPlayerAchievementsRequest(int appId, String steamId, String language) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetPlayerSummariesRequestBuilder(steamIds).buildRequest();
-	}
+    public static GetUserStatsForGameRequest createGetUserStatsForGameRequest(int appId, String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetFriendListRequest createGetFriendListRequest(String steamId) {
+    public static GetUserStatsForGameRequest createGetUserStatsForGameRequest(int appId, String steamId, String language) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetFriendListRequestBuilder(steamId).buildRequest();
-	}
+    public static GetOwnedGamesRequest createGetOwnedGamesRequest(String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetFriendListRequest createGetFriendListRequest(
-			String steamId, Relationship relationship) {
+    public static GetOwnedGamesRequest createGetOwnedGamesRequest(String steamId, boolean includeAppInfo, boolean includePlayedFreeGames, List<Integer> appIdsFilter) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetFriendListRequestBuilder(steamId).relationship(
-				relationship).buildRequest();
-	}
+    public static GetRecentlyPlayedGamesRequest createGetRecentlyPlayedGamesRequest(String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetPlayerAchievementsRequest createGetPlayerAchievementsRequest(
-			int appId, String steamId) {
+    public static GetRecentlyPlayedGamesRequest createGetRecentlyPlayedGamesRequest(String steamId, Integer count) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetPlayerAchievementsRequestBuilder(steamId, appId)
-				.buildRequest();
-	}
+    public static IsPlayingSharedGameRequest createIsPlayingSharedGameRequest(String steamId, Integer appIdPlaying) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetPlayerAchievementsRequest createGetPlayerAchievementsRequest(
-			int appId, String steamId, String language) {
+    public static GetSchemaForGameRequest createGetSchemaForGameRequest(Integer appId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetPlayerAchievementsRequestBuilder(steamId, appId)
-				.language(language).buildRequest();
-	}
+    public static GetPlayerBansRequest createGetPlayerBansRequest(List<String> steamIds) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetUserStatsForGameRequest createGetUserStatsForGameRequest(
-			int appId, String steamId) {
+    public static GetGameItemsRequest createGetGameItemsRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetUserStatsForGameRequestBuilder(steamId, appId)
-				.buildRequest();
-	}
+    public static GetHeroesRequest createGetHeroesRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetUserStatsForGameRequest createGetUserStatsForGameRequest(
-			int appId, String steamId, String language) {
+    public static GetLeagueListingRequest createGetLeagueListingRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetUserStatsForGameRequestBuilder(steamId, appId).language(
-				language).buildRequest();
-	}
+    public static GetLiveLeagueGamesRequest createGetLiveLeagueGamesRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetOwnedGamesRequest createGetOwnedGamesRequest(String steamId) {
+    public static GetMatchDetailsRequest createGetMatchDetailsRequest(String matchId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetOwnedGamesRequestBuilder(steamId).buildRequest();
-	}
+    public static GetMatchHistoryBySequenceNumRequest createGetMatchHistoryBySequenceNumRequest(Long startAtMatchSeqMum, Integer matchesRequested) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetOwnedGamesRequest createGetOwnedGamesRequest(
-			String steamId, boolean includeAppInfo,
-			boolean includePlayedFreeGames, List<Integer> appIdsFilter) {
+    public static GetMatchHistoryRequest createGetMatchHistoryRequest(String accountId, GetMatchHistoryRequest.GameMode gameMode) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetOwnedGamesRequestBuilder(steamId)
-				.includeAppInfo(includeAppInfo)
-				.includePlayedFreeGames(includePlayedFreeGames)
-				.appIdsFilter(appIdsFilter).buildRequest();
-	}
+    public static GetTeamInfoByTeamIDRequest createGetTeamInfoByTeamIDRequest(Long teamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetRecentlyPlayedGamesRequest createGetRecentlyPlayedGamesRequest(
-			String steamId) {
+    public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetRecentlyPlayedGamesRequestBuilder(steamId).buildRequest();
-	}
+    public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, Date startTime, Date endTime, String playerAccountID) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetRecentlyPlayedGamesRequest createGetRecentlyPlayedGamesRequest(
-			String steamId, Integer count) {
+    public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, Integer seriesId, String playerAccountID) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetRecentlyPlayedGamesRequestBuilder(steamId).count(count)
-				.buildRequest();
-	}
+    public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, String matchId, String playerAccountID) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static IsPlayingSharedGameRequest createIsPlayingSharedGameRequest(
-			String steamId, Integer appIdPlaying) {
+    public static GetPlayerOfficialInfoRequest createGetPlayerOfficialInfoRequest(String accountId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new IsPlayingSharedGameRequestBuilder(steamId, appIdPlaying)
-				.buildRequest();
-	}
+    public static GetProPlayerListRequest createGetProPlayerListRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetSchemaForGameRequest createGetSchemaForGameRequest(
-			Integer appId) {
+    public static GetAppListRequest createGetAppListRequest() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetSchemaForGameRequestBuilder(appId).buildRequest();
-	}
+    /**
+     * @param vanityUrl The vanity URL to get a SteamID for (Can simply be the Steam user name) (NOT NULL)
+     * @param urlType The type of vanity URL<br>1 (default): Individual profile<br>2: Group<br>3: Official game group
+     * @return The request
+     */
+    public static ResolveVanityUrlRequest createResolveVanityUrlRequest(String vanityUrl, Integer urlType) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetPlayerBansRequest createGetPlayerBansRequest(
-			List<String> steamIds) {
+    public static GetPlayerItemsRequest createGetPlayerItemsRequest(String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		return new GetPlayerBansRequestBuilder(steamIds).buildRequest();
-	}
+    public static GetSchemaItemsRequest createGetSchemaItemsRequest(String language, Integer start) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetGameItemsRequest createGetGameItemsRequest() {
-		return new GetGameItemsRequestBuilder().buildRequest();
-	}
+    public static GetSchemaOverviewRequest createGetSchemaOverviewRequest(String language) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public static GetHeroesRequest createGetHeroesRequest() {
-		return new GetHeroesRequestBuilder().language("en").buildRequest();
-	}
-
-	public static GetLeagueListingRequest createGetLeagueListingRequest() {
-		return new GetLeagueListingRequestBuilder().language("en").buildRequest();
-	}
-
-	public static GetLiveLeagueGamesRequest createGetLiveLeagueGamesRequest() {
-		return new GetLiveLeagueGamesRequestBuilder().buildRequest();
-	}
-
-	public static GetMatchDetailsRequest createGetMatchDetailsRequest(String matchId) {
-		return new GetMatchDetailsRequestBuilder(matchId).buildRequest();
-	}
-
-	public static GetMatchHistoryBySequenceNumRequest createGetMatchHistoryBySequenceNumRequest(Long startAtMatchSeqMum,Integer matchesRequested ) {
-		return new GetMatchHistoryBySequenceNumRequestBuilder()
-				.startAtMatchSeqNum(startAtMatchSeqMum)
-				.matchesRequested(matchesRequested)
-				.buildRequest();
-	}
-
-	public static GetMatchHistoryRequest createGetMatchHistoryRequest(String accountId, GetMatchHistoryRequest.GameMode gameMode) {
-		return new GetMatchHistoryRequestBuilder()
-				.gameMode(gameMode)
-				.accountId(accountId)
-				.buildRequest();
-	}
-
-	public static GetTeamInfoByTeamIDRequest createGetTeamInfoByTeamIDRequest(Long teamId) {
-		return new GetTeamInfoByTeamIDRequestBuilder()
-				.startAtTeamId(teamId)
-				.teamsRequested(1)
-				.buildRequest();
-	}
-
-	public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId) {
-		return new GetFantasyPlayerStatsRequestBuilder(fantasyLeagueId).buildRequest();
-	}
-
-	public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, Date startTime, Date endTime, String playerAccountID) {
-		return new GetFantasyPlayerStatsRequestBuilder(fantasyLeagueId)
-				.startTime(startTime)
-				.endTime(endTime)
-				.playerAccountID(playerAccountID)
-				.buildRequest();
-	}
-
-	public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, Integer seriesId, String playerAccountID) {
-		return new GetFantasyPlayerStatsRequestBuilder(fantasyLeagueId)
-				.seriesID(seriesId)
-				.playerAccountID(playerAccountID)
-				.buildRequest();
-	}
-
-	public static GetFantasyPlayerStatsRequest createGetFantasyPlayerStatsRequest(String fantasyLeagueId, String matchId, String playerAccountID) {
-		return new GetFantasyPlayerStatsRequestBuilder(fantasyLeagueId)
-				.matchId(matchId)
-				.playerAccountID(playerAccountID)
-				.buildRequest();
-	}
-
-	public static GetPlayerOfficialInfoRequest createGetPlayerOfficialInfoRequest(String accountId) {
-		return new GetPlayerOfficialInfoRequestBuilder(accountId).buildRequest();
-	}
-
-	public static GetProPlayerListRequest createGetProPlayerListRequest() {
-		return new GetProPlayerListRequestBuilder().buildRequest();
-	}
-
-	public static GetAppListRequest createGetAppListRequest() {
-		return new GetAppListRequest.GetAppListRequestBuilder().buildRequest();
-	}
-
-	/**
-	 * @param vanityUrl The vanity URL to get a SteamID for (Can simply be the Steam user name) (NOT NULL)
-	 * @param urlType The type of vanity URL<br>1 (default): Individual profile<br>2: Group<br>3: Official game group
-	 * @return The request
-	 */
-	public static ResolveVanityUrlRequest createResolveVanityUrlRequest(String vanityUrl, Integer urlType) {
-		return new ResolveVanityUrlRequestBuilder(vanityUrl)
-				.urlType(urlType)
-				.buildRequest();
-	}
-
-	public static GetPlayerItemsRequest createGetPlayerItemsRequest(String steamId) {
-		return new GetPlayerItemsRequestBuilder(steamId).buildRequest();
-	}
-
-	public static GetSchemaItemsRequest createGetSchemaItemsRequest(String language, Integer start) {
-		return new GetSchemaItemsRequestBuilder()
-				.language(language)
-				.start(start)
-				.buildRequest();
-	}
-
-	public static GetSchemaOverviewRequest createGetSchemaOverviewRequest(String language) {
-		return new GetSchemaOverviewRequest.GetSchemaOverviewRequestBuilder()
-				.language(language)
-				.buildRequest();
-	}
-
-	public static GetUGCFileDetailsRequest createGetUGCFileDetailsRequest(Long ugcId, Integer appId, String steamId) {
-		return new GetUGCFileDetailsRequest.GetUGCFileDetailsRequestBuilder(ugcId, appId)
-				.steamId(steamId)
-				.buildRequest();
-	}
+    public static GetUGCFileDetailsRequest createGetUGCFileDetailsRequest(Long ugcId, Integer appId, String steamId) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

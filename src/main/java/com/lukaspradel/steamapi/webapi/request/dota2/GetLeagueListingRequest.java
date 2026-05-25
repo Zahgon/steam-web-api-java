@@ -13,17 +13,18 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetLeagueListing"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetLeagueListing</a>
  * @author Pazus
- *
  */
-public class GetLeagueListingRequest extends SteamWebApiRequest{
-    public GetLeagueListingRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetLeagueListingRequest extends SteamWebApiRequest {
+
+    public GetLeagueListingRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetLeagueListingRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetLeagueListingRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
@@ -34,36 +35,31 @@ public class GetLeagueListingRequest extends SteamWebApiRequest{
          * @author Pazus
          */
         private String language;
+
         public static final String REQUEST_PARAM_LANGUAGE = "language";
 
         public GetLeagueListingRequestBuilder language(String language) {
-            this.language = language;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_MATCH;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_LEAGUE_LISTING;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetLeagueListingRequest buildRequest() {
-
-            if (language != null) {
-                addParameter(REQUEST_PARAM_LANGUAGE,language);
-            }
-
-            return new GetLeagueListingRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

@@ -12,57 +12,47 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://developer.valvesoftware.com/wiki/Steam_Web_API#GetSchemaForGame_.28v2.29"
  *      >https://developer.valvesoftware.com/wiki/Steam_Web_API#GetSchemaForGame_.28v2.29</a>
  * @author lpradel
- *
  */
 public class GetSchemaForGameRequest extends SteamWebApiRequest {
 
-	private GetSchemaForGameRequest(SteamWebApiRequestBuilder builder) {
-		super(builder);
-	}
+    private GetSchemaForGameRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
-	/**
-	 * Builder object to create instances of {@link SteamWebApiRequest} for
-	 * request type {@link GetSchemaForGameRequest}.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	public static class GetSchemaForGameRequestBuilder extends
-			AbstractSteamWebApiRequestBuilder {
+    /**
+     * Builder object to create instances of {@link SteamWebApiRequest} for
+     * request type {@link GetSchemaForGameRequest}.
+     *
+     * @author lpradel
+     */
+    public static class GetSchemaForGameRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
-		private final Integer appId;
+        private final Integer appId;
 
-		public static final String REQUEST_PARAM_APP_ID = "appid";
+        public static final String REQUEST_PARAM_APP_ID = "appid";
 
-		public GetSchemaForGameRequestBuilder(Integer appId) {
+        public GetSchemaForGameRequestBuilder(Integer appId) {
+            this.appId = appId;
+        }
 
-			this.appId = appId;
-		}
+        @Override
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterface getInterface() {
+        @Override
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			return SteamWebApiInterface.I_STEAM_USER_STATS;
-		}
+        @Override
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		@Override
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return SteamWebApiInterfaceMethod.GET_SCHEMA_FOR_GAME;
-		}
-
-		@Override
-		protected SteamWebApiVersion getVersion() {
-
-			return SteamWebApiVersion.VERSION_TWO;
-		}
-
-		@Override
-		public GetSchemaForGameRequest buildRequest() {
-
-			addParameter(REQUEST_PARAM_APP_ID, appId);
-
-			return new GetSchemaForGameRequest(this);
-		}
-	}
+        @Override
+        public GetSchemaForGameRequest buildRequest() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

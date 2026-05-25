@@ -13,17 +13,18 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetTeamInfoByTeamID"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetTeamInfoByTeamID</a>
  * @author Pazus
- *
  */
-public class GetTeamInfoByTeamIDRequest extends SteamWebApiRequest{
-    public GetTeamInfoByTeamIDRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+public class GetTeamInfoByTeamIDRequest extends SteamWebApiRequest {
+
+    public GetTeamInfoByTeamIDRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetTeamInfoByTeamIDRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetTeamInfoByTeamIDRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
@@ -36,42 +37,31 @@ public class GetTeamInfoByTeamIDRequest extends SteamWebApiRequest{
         public static final String REQUEST_PARAM_TEAMS_REQUESTED = "teams_requested";
 
         public GetTeamInfoByTeamIDRequestBuilder startAtTeamId(Long startAtTeamId) {
-            this.startAtTeamId = startAtTeamId;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetTeamInfoByTeamIDRequestBuilder teamsRequested(Integer teamsRequested) {
-            this.teamsRequested = teamsRequested;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_MATCH;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_TEAM_INFO_BY_TEAM_ID;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetTeamInfoByTeamIDRequest buildRequest() {
-
-            if (startAtTeamId != null) {
-                addParameter(REQUEST_PARAM_START_AT_TEAM_ID,startAtTeamId);
-            }
-
-            if (teamsRequested != null) {
-                addParameter(REQUEST_PARAM_TEAMS_REQUESTED,teamsRequested);
-            }
-
-            return new GetTeamInfoByTeamIDRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

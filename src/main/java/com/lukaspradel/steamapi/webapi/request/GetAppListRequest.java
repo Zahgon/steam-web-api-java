@@ -12,34 +12,33 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiServi
  *      "https://partner.steamgames.com/doc/webapi/ISteamApps#GetAppList"
  *      >https://partner.steamgames.com/doc/webapi/ISteamApps#GetAppList</a>
  * @author jbleau
- *
  */
 public class GetAppListRequest extends SteamWebApiRequest {
+
     protected GetAppListRequest(SteamWebApiRequestBuilder builder) {
         super(builder);
     }
 
-    public static class GetAppListRequestBuilder extends
-            AbstractSteamWebApiServiceRequestBuilder {
+    public static class GetAppListRequestBuilder extends AbstractSteamWebApiServiceRequestBuilder {
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_STEAM_APPS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_APP_LIST;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_TWO;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetAppListRequest buildRequest() {
-            return new GetAppListRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

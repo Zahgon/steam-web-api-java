@@ -13,44 +13,43 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetGameItems"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetGameItems</a>
  * @author Pazus
- *
  */
 public class GetGameItemsRequest extends SteamWebApiRequest {
-    public GetGameItemsRequest(SteamWebApiRequestBuilder builder) {super(builder);}
+
+    public GetGameItemsRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetGameItemsRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetGameItemsRequestBuilder extends AbstractSteamWebApiRequestBuilder {
+
         private String language;
 
         public static final String REQUEST_PARAM_LANGUAGE = "language";
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_ECON_DOTA2;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_GAME_ITEMS;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetGameItemsRequest buildRequest() {
-            if (language != null) {
-                addParameter(REQUEST_PARAM_LANGUAGE, language);
-            }
-            return new GetGameItemsRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

@@ -1,6 +1,5 @@
 package com.lukaspradel.steamapi.webapi.request.dota2;
 
-
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiInterface;
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiInterfaceMethod;
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiVersion;
@@ -14,7 +13,6 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetHeroes"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetHeroes</a>
  * @author Pazus
- *
  */
 public class GetHeroesRequest extends SteamWebApiRequest {
 
@@ -27,10 +25,8 @@ public class GetHeroesRequest extends SteamWebApiRequest {
      * request type {@link GetHeroesRequest}.
      *
      * @author Pazus
-     *
      */
-    public static class GetHeroesRequestBuilder extends
-            AbstractSteamWebApiRequestBuilder {
+    public static class GetHeroesRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
         /**
          * ISO639-1 language code
@@ -39,6 +35,7 @@ public class GetHeroesRequest extends SteamWebApiRequest {
          * @author Pazus
          */
         private String language;
+
         private Boolean itemizedonly;
 
         public static final String REQUEST_PARAM_LANGUAGE = "language";
@@ -46,46 +43,31 @@ public class GetHeroesRequest extends SteamWebApiRequest {
         public static final String REQUEST_PARAM_ITEMIZEDONLY = "itemizedonly";
 
         public GetHeroesRequestBuilder language(String language) {
-
-            this.language = language;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public GetHeroesRequestBuilder itemizedonly(Boolean itemizedonly) {
-            this.itemizedonly = itemizedonly;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-
-            return SteamWebApiInterface.I_ECON_DOTA2;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-            return SteamWebApiInterfaceMethod.GET_HEROES;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         public GetHeroesRequest buildRequest() {
-
-            if (language != null) {
-                addParameter(REQUEST_PARAM_LANGUAGE,language);
-            }
-
-            if (itemizedonly != null) {
-                addParameter(REQUEST_PARAM_ITEMIZEDONLY,itemizedonly.toString());
-            }
-
-            return new GetHeroesRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

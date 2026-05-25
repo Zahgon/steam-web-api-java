@@ -2,7 +2,6 @@ package com.lukaspradel.steamapi.webapi.request;
 
 import java.util.Collections;
 import java.util.Map;
-
 import com.lukaspradel.steamapi.core.SteamApiRequest;
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiInterface;
 import com.lukaspradel.steamapi.webapi.core.SteamWebApiInterfaceMethod;
@@ -13,101 +12,87 @@ import com.lukaspradel.steamapi.webapi.core.SteamWebApiVersion;
  * optional properties.
  *
  * @author lpradel
- *
  */
 public class SteamWebApiRequest extends SteamApiRequest {
 
-	private final SteamWebApiInterface apiInterface;
+    private final SteamWebApiInterface apiInterface;
 
-	private final SteamWebApiInterfaceMethod interfaceMethod;
+    private final SteamWebApiInterfaceMethod interfaceMethod;
 
-	private final SteamWebApiVersion version;
+    private final SteamWebApiVersion version;
 
-	protected SteamWebApiRequest(SteamWebApiRequestBuilder builder) {
+    protected SteamWebApiRequest(SteamWebApiRequestBuilder builder) {
+        super(builder.getParameters());
+        this.apiInterface = builder.getInterface();
+        this.interfaceMethod = builder.getInterfaceMethod();
+        this.version = builder.getVersion();
+    }
 
-		super(builder.getParameters());
+    public SteamWebApiInterface getApiInterface() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-		this.apiInterface = builder.getInterface();
-		this.interfaceMethod = builder.getInterfaceMethod();
-		this.version = builder.getVersion();
-	}
+    public SteamWebApiInterfaceMethod getInterfaceMethod() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public SteamWebApiInterface getApiInterface() {
-		return apiInterface;
-	}
+    public SteamWebApiVersion getVersion() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public SteamWebApiInterfaceMethod getInterfaceMethod() {
-		return interfaceMethod;
-	}
+    public Class<?> getResponseType() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-	public SteamWebApiVersion getVersion() {
-		return version;
-	}
+    /**
+     * Generic builder class to create instances of {@link SteamWebApiRequest}.
+     * Consider using subclasses of this to create concrete requests for
+     * covenience.
+     *
+     * @author lpradel
+     */
+    public static class SteamWebApiRequestBuilder {
 
-	public Class<?> getResponseType() {
+        private final SteamWebApiInterface apiInterface;
 
-		return interfaceMethod.getResponseType();
-	}
+        private final SteamWebApiInterfaceMethod interfaceMethod;
 
-	/**
-	 * Generic builder class to create instances of {@link SteamWebApiRequest}.
-	 * Consider using subclasses of this to create concrete requests for
-	 * covenience.
-	 *
-	 * @author lpradel
-	 *
-	 */
-	public static class SteamWebApiRequestBuilder {
+        private final SteamWebApiVersion version;
 
-		private final SteamWebApiInterface apiInterface;
+        private final Map<String, String> parameters;
 
-		private final SteamWebApiInterfaceMethod interfaceMethod;
+        protected SteamWebApiRequestBuilder() {
+            apiInterface = null;
+            interfaceMethod = null;
+            version = null;
+            parameters = null;
+        }
 
-		private final SteamWebApiVersion version;
+        protected SteamWebApiRequestBuilder(SteamWebApiInterface apiInterface, SteamWebApiInterfaceMethod interfaceMethod, SteamWebApiVersion version, Map<String, String> parameters) {
+            this.apiInterface = apiInterface;
+            this.interfaceMethod = interfaceMethod;
+            this.version = version;
+            this.parameters = parameters;
+        }
 
-		private final Map<String, String> parameters;
+        protected SteamWebApiInterface getInterface() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		protected SteamWebApiRequestBuilder() {
+        protected SteamWebApiInterfaceMethod getInterfaceMethod() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			apiInterface = null;
-			interfaceMethod = null;
-			version = null;
-			parameters = null;
-		}
+        protected SteamWebApiVersion getVersion() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-		protected SteamWebApiRequestBuilder(SteamWebApiInterface apiInterface,
-				SteamWebApiInterfaceMethod interfaceMethod,
-				SteamWebApiVersion version, Map<String, String> parameters) {
+        protected Map<String, String> getParameters() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
 
-			this.apiInterface = apiInterface;
-			this.interfaceMethod = interfaceMethod;
-			this.version = version;
-			this.parameters = parameters;
-		}
-
-		protected SteamWebApiInterface getInterface() {
-
-			return apiInterface;
-		}
-
-		protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-
-			return interfaceMethod;
-		}
-
-		protected SteamWebApiVersion getVersion() {
-
-			return version;
-		}
-
-		protected Map<String, String> getParameters() {
-
-			return Collections.unmodifiableMap(parameters);
-		}
-
-		public SteamWebApiRequest build() {
-
-			return new SteamWebApiRequest(this);
-		}
-	}
+        public SteamWebApiRequest build() {
+            throw new UnsupportedOperationException("STUB: not implemented");
+        }
+    }
 }

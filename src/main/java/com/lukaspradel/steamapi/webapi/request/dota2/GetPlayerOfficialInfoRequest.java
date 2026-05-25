@@ -13,17 +13,18 @@ import com.lukaspradel.steamapi.webapi.request.builders.AbstractSteamWebApiReque
  *      "https://wiki.teamfortress.com/wiki/WebAPI/GetPlayerOfficialInfo"
  *      >https://wiki.teamfortress.com/wiki/WebAPI/GetPlayerOfficialInfo</a>
  * @author Pazus
- *
  */
 public class GetPlayerOfficialInfoRequest extends SteamWebApiRequest {
-    public GetPlayerOfficialInfoRequest(SteamWebApiRequestBuilder builder) { super(builder);}
+
+    public GetPlayerOfficialInfoRequest(SteamWebApiRequestBuilder builder) {
+        super(builder);
+    }
 
     /**
      * Builder object to create instances of {@link SteamWebApiRequest} for
      * request type {@link GetPlayerOfficialInfoRequest}.
      *
      * @author Pazus
-     *
      */
     public static class GetPlayerOfficialInfoRequestBuilder extends AbstractSteamWebApiRequestBuilder {
 
@@ -37,24 +38,22 @@ public class GetPlayerOfficialInfoRequest extends SteamWebApiRequest {
 
         @Override
         public GetPlayerOfficialInfoRequest buildRequest() {
-
-            addParameter(REQUEST_PARAM_ACCOUNT_ID, accountId);
-            return new GetPlayerOfficialInfoRequest(this);
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterface getInterface() {
-            return SteamWebApiInterface.I_DOTA2_FANTASY;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiInterfaceMethod getInterfaceMethod() {
-            return SteamWebApiInterfaceMethod.GET_PLAYER_OFFICIAL_INFO;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         @Override
         protected SteamWebApiVersion getVersion() {
-            return SteamWebApiVersion.VERSION_ONE;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }
